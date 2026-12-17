@@ -1,0 +1,450 @@
+{
+  "GAT+AR+Res (Ours)": {
+    "5U5T": {
+      "mean": 394.0,
+      "std": 7.1,
+      "per_seed": [
+        388.7,
+        389.3,
+        404.0
+      ],
+      "layouts_mean": {
+        "uniform": 417.1,
+        "all_close": 315.3,
+        "all_far": 439.0,
+        "clustered": 404.7
+      },
+      "layouts_std": {
+        "uniform": 5.6,
+        "all_close": 7.8,
+        "all_far": 11.6,
+        "clustered": 11.7
+      },
+      "n_seeds": 3
+    },
+    "5U10T": {
+      "mean": 707.3,
+      "std": 8.3,
+      "per_seed": [
+        716.7,
+        696.4,
+        708.7
+      ],
+      "layouts_mean": {
+        "uniform": 742.0,
+        "all_close": 553.4,
+        "all_far": 799.0,
+        "clustered": 734.6
+      },
+      "layouts_std": {
+        "uniform": 6.5,
+        "all_close": 12.6,
+        "all_far": 18.7,
+        "clustered": 20.3
+      },
+      "n_seeds": 3
+    },
+    "10U30T": {
+      "mean": 997.0,
+      "std": 6.0,
+      "per_seed": [
+        1005.4,
+        992.1,
+        993.5
+      ],
+      "layouts_mean": {
+        "uniform": 1020.8,
+        "all_close": 809.2,
+        "all_far": 1118.2,
+        "clustered": 1040.0
+      },
+      "layouts_std": {
+        "uniform": 8.9,
+        "all_close": 3.0,
+        "all_far": 8.8,
+        "clustered": 14.2
+      },
+      "n_seeds": 3
+    },
+    "20U50T": {
+      "mean": 878.6,
+      "std": 4.8,
+      "per_seed": [
+        883.5,
+        872.1,
+        880.2
+      ],
+      "layouts_mean": {
+        "uniform": 916.3,
+        "all_close": 732.9,
+        "all_far": 969.2,
+        "clustered": 896.0
+      },
+      "layouts_std": {
+        "uniform": 8.3,
+        "all_close": 4.6,
+        "all_far": 3.9,
+        "clustered": 4.6
+      },
+      "n_seeds": 3
+    },
+    "30U75T": {
+      "mean": 957.9,
+      "std": 32.2,
+      "per_seed": [
+        1001.9,
+        925.6,
+        946.1
+      ],
+      "layouts_mean": {
+        "uniform": 1001.5,
+        "all_close": 799.2,
+        "all_far": 1060.2,
+        "clustered": 970.5
+      },
+      "layouts_std": {
+        "uniform": 46.5,
+        "all_close": 5.0,
+        "all_far": 60.6,
+        "clustered": 21.6
+      },
+      "n_seeds": 3
+    }
+  },
+  "GCC+AR+Res": {
+    "5U5T": {
+      "mean": 395.6,
+      "std": 6.6,
+      "per_seed": [
+        388.9,
+        393.4,
+        404.6
+      ],
+      "layouts_mean": {
+        "uniform": 414.8,
+        "all_close": 322.2,
+        "all_far": 438.9,
+        "clustered": 406.6
+      },
+      "layouts_std": {
+        "uniform": 8.3,
+        "all_close": 3.6,
+        "all_far": 11.9,
+        "clustered": 8.4
+      },
+      "n_seeds": 3
+    },
+    "5U10T": {
+      "mean": 736.0,
+      "std": 20.6,
+      "per_seed": [
+        707.0,
+        747.8,
+        753.1
+      ],
+      "layouts_mean": {
+        "uniform": 776.2,
+        "all_close": 563.9,
+        "all_far": 846.4,
+        "clustered": 757.3
+      },
+      "layouts_std": {
+        "uniform": 21.8,
+        "all_close": 15.3,
+        "all_far": 22.0,
+        "clustered": 24.0
+      },
+      "n_seeds": 3
+    },
+    "10U30T": {
+      "mean": 1228.0,
+      "std": 128.8,
+      "per_seed": [
+        1409.9,
+        1145.5,
+        1128.5
+      ],
+      "layouts_mean": {
+        "uniform": 1315.3,
+        "all_close": 868.7,
+        "all_far": 1310.3,
+        "clustered": 1417.5
+      },
+      "layouts_std": {
+        "uniform": 93.1,
+        "all_close": 7.1,
+        "all_far": 107.8,
+        "clustered": 365.2
+      },
+      "n_seeds": 3
+    },
+    "20U50T": {
+      "mean": 1004.2,
+      "std": 68.8,
+      "per_seed": [
+        949.9,
+        961.5,
+        1101.2
+      ],
+      "layouts_mean": {
+        "uniform": 1040.5,
+        "all_close": 782.1,
+        "all_far": 1106.5,
+        "clustered": 1087.8
+      },
+      "layouts_std": {
+        "uniform": 44.2,
+        "all_close": 13.4,
+        "all_far": 63.8,
+        "clustered": 161.0
+      },
+      "n_seeds": 3
+    },
+    "30U75T": {
+      "mean": 1568.1,
+      "std": 396.5,
+      "per_seed": [
+        1009.7,
+        1803.7,
+        1891.0
+      ],
+      "layouts_mean": {
+        "uniform": 2010.0,
+        "all_close": 874.3,
+        "all_far": 2073.2,
+        "clustered": 1315.1
+      },
+      "layouts_std": {
+        "uniform": 678.6,
+        "all_close": 58.5,
+        "all_far": 677.1,
+        "clustered": 198.8
+      },
+      "n_seeds": 3
+    }
+  },
+  "GAT+AR (w/o Res)": {
+    "5U5T": {
+      "mean": 393.0,
+      "std": 3.4,
+      "per_seed": [
+        388.2,
+        395.4,
+        395.3
+      ],
+      "layouts_mean": {
+        "uniform": 410.9,
+        "all_close": 324.0,
+        "all_far": 432.8,
+        "clustered": 404.2
+      },
+      "layouts_std": {
+        "uniform": 5.7,
+        "all_close": 5.2,
+        "all_far": 0.8,
+        "clustered": 6.4
+      },
+      "n_seeds": 3
+    },
+    "5U10T": {
+      "mean": 696.9,
+      "std": 5.3,
+      "per_seed": [
+        701.8,
+        699.3,
+        689.6
+      ],
+      "layouts_mean": {
+        "uniform": 733.0,
+        "all_close": 558.6,
+        "all_far": 788.6,
+        "clustered": 707.3
+      },
+      "layouts_std": {
+        "uniform": 9.2,
+        "all_close": 8.4,
+        "all_far": 12.9,
+        "clustered": 3.5
+      },
+      "n_seeds": 3
+    },
+    "10U30T": {
+      "mean": 1205.8,
+      "std": 82.4,
+      "per_seed": [
+        1194.5,
+        1111.0,
+        1311.8
+      ],
+      "layouts_mean": {
+        "uniform": 1008.3,
+        "all_close": 801.8,
+        "all_far": 1363.3,
+        "clustered": 1649.6
+      },
+      "layouts_std": {
+        "uniform": 14.0,
+        "all_close": 10.2,
+        "all_far": 13.2,
+        "clustered": 339.0
+      },
+      "n_seeds": 3
+    },
+    "20U50T": {
+      "mean": 872.8,
+      "std": 7.9,
+      "per_seed": [
+        883.8,
+        865.4,
+        869.3
+      ],
+      "layouts_mean": {
+        "uniform": 905.5,
+        "all_close": 727.9,
+        "all_far": 971.4,
+        "clustered": 886.5
+      },
+      "layouts_std": {
+        "uniform": 7.6,
+        "all_close": 9.3,
+        "all_far": 13.2,
+        "clustered": 6.0
+      },
+      "n_seeds": 3
+    },
+    "30U75T": {
+      "mean": 947.7,
+      "std": 80.7,
+      "per_seed": [
+        1061.5,
+        883.7,
+        898.0
+      ],
+      "layouts_mean": {
+        "uniform": 935.0,
+        "all_close": 767.5,
+        "all_far": 1072.8,
+        "clustered": 1015.7
+      },
+      "layouts_std": {
+        "uniform": 17.1,
+        "all_close": 14.5,
+        "all_far": 139.1,
+        "clustered": 152.0
+      },
+      "n_seeds": 3
+    }
+  },
+  "GAT+NAR": {
+    "5U5T": {
+      "mean": 384.3,
+      "std": 8.2,
+      "per_seed": [
+        384.5,
+        374.1,
+        394.3
+      ],
+      "layouts_mean": {
+        "uniform": 407.7,
+        "all_close": 313.1,
+        "all_far": 426.9,
+        "clustered": 389.6
+      },
+      "layouts_std": {
+        "uniform": 7.0,
+        "all_close": 7.4,
+        "all_far": 9.8,
+        "clustered": 9.4
+      },
+      "n_seeds": 3
+    },
+    "5U10T": {
+      "mean": 709.5,
+      "std": 15.5,
+      "per_seed": [
+        710.8,
+        690.0,
+        727.8
+      ],
+      "layouts_mean": {
+        "uniform": 742.1,
+        "all_close": 554.5,
+        "all_far": 807.7,
+        "clustered": 733.7
+      },
+      "layouts_std": {
+        "uniform": 17.0,
+        "all_close": 0.8,
+        "all_far": 25.6,
+        "clustered": 19.5
+      },
+      "n_seeds": 3
+    },
+    "10U30T": {
+      "mean": 1091.4,
+      "std": 101.9,
+      "per_seed": [
+        1235.5,
+        1016.5,
+        1022.2
+      ],
+      "layouts_mean": {
+        "uniform": 1056.5,
+        "all_close": 832.1,
+        "all_far": 1235.6,
+        "clustered": 1241.4
+      },
+      "layouts_std": {
+        "uniform": 17.1,
+        "all_close": 7.2,
+        "all_far": 141.0,
+        "clustered": 244.4
+      },
+      "n_seeds": 3
+    },
+    "20U50T": {
+      "mean": 928.1,
+      "std": 0.3,
+      "per_seed": [
+        928.5,
+        928.0,
+        927.8
+      ],
+      "layouts_mean": {
+        "uniform": 972.2,
+        "all_close": 770.5,
+        "all_far": 1029.1,
+        "clustered": 940.8
+      },
+      "layouts_std": {
+        "uniform": 5.7,
+        "all_close": 10.3,
+        "all_far": 9.5,
+        "clustered": 5.6
+      },
+      "n_seeds": 3
+    },
+    "30U75T": {
+      "mean": 981.6,
+      "std": 28.3,
+      "per_seed": [
+        966.0,
+        957.5,
+        1021.4
+      ],
+      "layouts_mean": {
+        "uniform": 1038.2,
+        "all_close": 822.1,
+        "all_far": 1065.6,
+        "clustered": 1000.6
+      },
+      "layouts_std": {
+        "uniform": 33.7,
+        "all_close": 3.7,
+        "all_far": 53.9,
+        "clustered": 29.8
+      },
+      "n_seeds": 3
+    }
+  }
+}
