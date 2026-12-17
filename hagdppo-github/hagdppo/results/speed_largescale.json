@@ -1,0 +1,101 @@
+{
+ "imm_10U30T": {
+  "makespan_mean": 4091.2,
+  "completed_only_mean": 1374.9,
+  "completion_pct": 59.0,
+  "timeout_pct": 33.0,
+  "crash_pct": 8.0,
+  "sec_per_ep_mean": 13.37,
+  "sec_per_ep_done": 4.97,
+  "steps_per_ep_mean": 854.1,
+  "steps_per_ep_done": 293.0
+ },
+ "rand1350_10U30T": {
+  "makespan_mean": 1078.9,
+  "completed_only_mean": 1009.0,
+  "completion_pct": 99.0,
+  "timeout_pct": 0.0,
+  "crash_pct": 1.0,
+  "sec_per_ep_mean": 3.06,
+  "sec_per_ep_done": 3.07,
+  "steps_per_ep_mean": 156.7,
+  "steps_per_ep_done": 156.8
+ },
+ "pred_10U30T": {
+  "makespan_mean": 1005.4,
+  "completed_only_mean": 1005.4,
+  "completion_pct": 100.0,
+  "timeout_pct": 0.0,
+  "crash_pct": 0.0,
+  "sec_per_ep_mean": 3.0,
+  "sec_per_ep_done": 3.0,
+  "steps_per_ep_mean": 158.4,
+  "steps_per_ep_done": 158.4
+ },
+ "imm_20U50T": {
+  "makespan_mean": 4973.8,
+  "completed_only_mean": 1275.1,
+  "completion_pct": 45.0,
+  "timeout_pct": 9.0,
+  "crash_pct": 46.0,
+  "sec_per_ep_mean": 10.56,
+  "sec_per_ep_done": 8.32,
+  "steps_per_ep_mean": 698.1,
+  "steps_per_ep_done": 558.0
+ },
+ "rand1350_20U50T": {
+  "makespan_mean": 879.3,
+  "completed_only_mean": 879.3,
+  "completion_pct": 100.0,
+  "timeout_pct": 0.0,
+  "crash_pct": 0.0,
+  "sec_per_ep_mean": 3.72,
+  "sec_per_ep_done": 3.72,
+  "steps_per_ep_mean": 251.2,
+  "steps_per_ep_done": 251.2
+ },
+ "pred_20U50T": {
+  "makespan_mean": 884.3,
+  "completed_only_mean": 884.3,
+  "completion_pct": 100.0,
+  "timeout_pct": 0.0,
+  "crash_pct": 0.0,
+  "sec_per_ep_mean": 3.73,
+  "sec_per_ep_done": 3.73,
+  "steps_per_ep_mean": 256.8,
+  "steps_per_ep_done": 256.8
+ },
+ "imm_30U75T": {
+  "makespan_mean": 4487.9,
+  "completed_only_mean": 1496.2,
+  "completion_pct": 54.0,
+  "timeout_pct": 18.0,
+  "crash_pct": 28.0,
+  "sec_per_ep_mean": 20.28,
+  "sec_per_ep_done": 16.84,
+  "steps_per_ep_mean": 1253.7,
+  "steps_per_ep_done": 1075.4
+ },
+ "rand1350_30U75T": {
+  "makespan_mean": 942.7,
+  "completed_only_mean": 942.7,
+  "completion_pct": 100.0,
+  "timeout_pct": 0.0,
+  "crash_pct": 0.0,
+  "sec_per_ep_mean": 8.34,
+  "sec_per_ep_done": 8.34,
+  "steps_per_ep_mean": 457.7,
+  "steps_per_ep_done": 457.7
+ },
+ "pred_30U75T": {
+  "makespan_mean": 999.8,
+  "completed_only_mean": 999.8,
+  "completion_pct": 100.0,
+  "timeout_pct": 0.0,
+  "crash_pct": 0.0,
+  "sec_per_ep_mean": 10.83,
+  "sec_per_ep_done": 10.83,
+  "steps_per_ep_mean": 553.3,
+  "steps_per_ep_done": 553.3
+ }
+}

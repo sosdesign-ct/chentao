@@ -1,0 +1,26 @@
+{
+ "A_all5": {
+  "label": "A: all tasks +redelivery",
+  "feas_pct": 100.0,
+  "mk_mean": 1555.2,
+  "mk_done_only": 1555.2,
+  "crash_pct": 0.0,
+  "timeout_pct": 0.0
+ },
+ "B_mix50": {
+  "label": "B: 50% +redelivery",
+  "feas_pct": 100.0,
+  "mk_mean": 994.1,
+  "mk_done_only": 994.1,
+  "crash_pct": 0.0,
+  "timeout_pct": 0.0
+ },
+ "C_resurvey": {
+  "label": "C: 50% +resurvey (full 2nd cycle)",
+  "feas_pct": 100.0,
+  "mk_mean": 1648.6,
+  "mk_done_only": 1648.6,
+  "crash_pct": 0.0,
+  "timeout_pct": 0.0
+ }
+}
